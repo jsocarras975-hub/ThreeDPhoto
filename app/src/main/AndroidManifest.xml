@@ -6,6 +6,7 @@
          under its own process, so strip any INTERNET permission a library
          tries to merge into this app. -->
     <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
     <!-- Only needed to save to the gallery on Android 8-9 (API 26-28).
          On API 29+ MediaStore needs no permission. -->
     <uses-permission
