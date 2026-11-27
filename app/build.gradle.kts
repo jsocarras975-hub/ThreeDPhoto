@@ -40,5 +40,5 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
     // On-device subject segmentation (model delivered via Google Play services).
-    implementation("com.google.mlkit:segmentation-subject:16.0.0-beta1")
+    implementation("com.google.android.gms:play-services-mlkit-subject-segmentation:16.0.0-beta1")
 }
